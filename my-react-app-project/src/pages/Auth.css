@@ -1,0 +1,75 @@
+.au-page {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 0;
+}
+
+.au-card {
+  width: 100%;
+  max-width: 430px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 34px 30px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
+}
+
+.au-head { text-align: center; margin-bottom: 22px; }
+.au-head h2 { font-size: 28px; color: #111827; }
+.au-head p { color: #6b7280; margin-top: 4px; }
+
+.au-card label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 6px;
+}
+.au-card input { margin-bottom: 16px; padding: 12px 14px; border-radius: 10px; }
+
+.au-pass { position: relative; }
+.au-pass input { padding-right: 70px; }
+.au-pass button {
+  position: absolute;
+  right: 10px;
+  top: 8px;
+  border: none;
+  background: none;
+  color: #2563eb;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.au-btn {
+  width: 100%;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 13px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.au-btn:hover { background: #1d4ed8; }
+.au-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.au-alert {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.au-foot { text-align: center; margin-top: 18px; color: #6b7280; font-size: 14px; }
+.au-foot a { color: #2563eb; font-weight: 600; text-decoration: none; }
+
+@media (max-width: 480px) {
+  .au-card { padding: 26px 18px; }
+}
